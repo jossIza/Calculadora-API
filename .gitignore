@@ -1,0 +1,36 @@
+### Build Artifacts ###
+# Ignorar las carpetas de compilación de Maven y Gradle
+/target/
+/bin/
+/build/
+
+### Dependencias de Maven ###
+# Archivos de la envoltura de Maven (wrapper)
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs y Archivos Temporales
+*.log
+*.zip
+*.tar
+*.jar
+
+### IntelliJ IDEA ###
+# Ignorar la carpeta de configuración de IntelliJ
+.idea/
+# Ignorar archivos del proyecto y del módulo
+*.iws
+*.iml
+*.ipr
+# Archivos generados
+/out/
+/classes/
+
+### Spring Boot ###
+# Archivos de ayuda que no son esenciales para la compilación
+HELP.md
+
+### Archivos del Sistema Operativo ###
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
